@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "weights": {
+    "pharmaceutical_relevance": 0.25,
+    "evidence_quality": 0.25,
+    "business_impact": 0.2,
+    "regulatory_significance": 0.15,
+    "innovation": 0.1,
+    "cross_functional_impact": 0.05
+  },
+  "gates": {
+    "final_score_min": 75,
+    "verification_status": "Verified",
+    "pharmaceutical_relevance_min": 70,
+    "evidence_quality_min": 70
+  },
+  "max_daily_items": 5,
+  "window_hours_primary": 24,
+  "window_hours_max": 72,
+  "source_priority": {
+    "added": "2026-12-30 (user instruction)",
+    "rule": "政策性新闻优先级最高，尤其是中国国家政府官方发布；其次为FDA等国际权威官方政府新闻；企业/行业新闻排在之后。优先级只决定采集顺序、排序和同分取舍，不放宽入选门槛和真实性要求。",
+    "tiers": [
+      {
+        "tier": 1,
+        "label": "中国国家政府官方政策发布",
+        "examples": [
+          "国务院",
+          "国家卫健委",
+          "国家药监局NMPA",
+          "CDE",
+          "科技部",
+          "工信部",
+          "网信办",
+          "国家数据局",
+          "国家医保局"
+        ]
+      },
+      {
+        "tier": 2,
+        "label": "国际权威官方政府/监管机构",
+        "examples": [
+          "FDA",
+          "HHS",
+          "NIH",
+          "EMA",
+          "European Commission",
+          "MHRA",
+          "PMDA",
+          "Health Canada",
+          "TGA",
+          "HSA",
+          "WHO",
+          "ICH"
+        ]
+      },
+      {
+        "tier": 3,
+        "label": "重点药企官方公告与同行评审研究",
+        "examples": [
+          "Pfizer等跨国药企",
+          "恒瑞等中国药企",
+          "Nature/NEJM/JAMA"
+        ]
+      },
+      {
+        "tier": 4,
+        "label": "行业媒体与其他来源",
+        "examples": []
+      }
+    ],
+    "application": [
+      "Layer 1 先检索 Tier 1，再检索 Tier 2",
+      "daily_rank 先按 tier 排序，同一 tier 内再按 final_score 排序",
+      "Part 1 与 Part 4 中先列中国政策，再列国际监管",
+      "Tier 1/2 事件即使未入选，也必须在 Part 4 Regulatory Intelligence 中报告"
+    ]
+  },
+  "change_log": [
+    {
+      "date": "2026-12-30",
+      "change": "added source_priority tiers per user instruction"
+    }
+  ]
+}

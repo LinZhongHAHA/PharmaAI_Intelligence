@@ -1,0 +1,203 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-12-30",
+  "sources": [
+    {
+      "name": "FDA",
+      "domain": "fda.gov",
+      "rss_api_verified": false,
+      "access_method": "web_search+official page",
+      "status": "reachable via search"
+    },
+    {
+      "name": "EMA",
+      "domain": "ema.europa.eu",
+      "rss_api_verified": false,
+      "access_method": "web_search+official page",
+      "status": "reachable via search"
+    },
+    {
+      "name": "MHRA",
+      "domain": "gov.uk",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search"
+    },
+    {
+      "name": "NMPA / 上海市药监局转载",
+      "domain": "nmpa.gov.cn; yjj.sh.gov.cn",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "indirect"
+    },
+    {
+      "name": "CDE",
+      "domain": "cde.org.cn",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "homepage indexed; no AI item Dec 27-30"
+    },
+    {
+      "name": "CFDI 核查中心",
+      "domain": "cfdi.org.cn",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search"
+    },
+    {
+      "name": "PR Newswire",
+      "domain": "prnewswire.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "ok"
+    },
+    {
+      "name": "GlobeNewswire",
+      "domain": "globenewswire.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "ok"
+    },
+    {
+      "name": "Fierce Pharma",
+      "domain": "fiercepharma.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "ok"
+    },
+    {
+      "name": "证券时报",
+      "domain": "stcn.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "ok"
+    },
+    {
+      "name": "Big pharma newsrooms (Pfizer, Lilly, AZ, Sanofi, Novartis)",
+      "domain": "various",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "no qualifying item Dec 27-30"
+    },
+    {
+      "name": "China pharma (恒瑞/药明康德/百济神州/石药)",
+      "domain": "various",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "no qualifying item Dec 28-29"
+    },
+    {
+      "name": "PMDA",
+      "domain": "pmda.go.jp",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "Health Canada",
+      "domain": "canada.ca",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "TGA",
+      "domain": "tga.gov.au",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "The Medicine Maker",
+      "domain": "themedicinemaker.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "Pharmaceutical Technology",
+      "domain": "pharmtech.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "Korean pharma press (etnews/yakup)",
+      "domain": "etnews.com; yakup.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "中国金融信息网",
+      "domain": "cnfin.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run2)"
+    },
+    {
+      "name": "WHO",
+      "domain": "who.int",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "ICH",
+      "domain": "ich.org",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "HSA",
+      "domain": "hsa.gov.sg",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "国家数据局",
+      "domain": "nda.gov.cn",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "MIIT",
+      "domain": "miit.gov.cn",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "HHS ORI",
+      "domain": "ori.hhs.gov",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "21财经",
+      "domain": "21jingji.com",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "澎湃新闻",
+      "domain": "thepaper.cn",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    },
+    {
+      "name": "HKEX news",
+      "domain": "hkexnews.hk",
+      "rss_api_verified": false,
+      "access_method": "web_search",
+      "status": "reachable via search (added 2026-12-30 run3)"
+    }
+  ],
+  "note": "本环境未验证任何 RSS/Atom/API 端点；Layer 1 实际为通过联网搜索定位官方页面，未标记为 RSS/API 采集。"
+}
